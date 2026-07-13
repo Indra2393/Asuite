@@ -1,0 +1,30 @@
+{
+  "_comment": "Step 13 template. Review against the output of 'uipathctl config generate' before installing - key names can change between Automation Suite versions.",
+  "fqdn": "__FQDN__",
+  "fixed_rke_address": "__FQDN__",
+  "multinode": "__MULTINODE__",
+  "install_type": "__INSTALL_TYPE__",
+  "admin_username": "__AS_ADMIN_USER__",
+  "admin_password": "__AS_ADMIN_PASSWORD__",
+  "profile": "__PROFILE__",
+  "telemetry_optout": "false",
+  "sql": {
+    "server_url": "__SQL_SERVER__",
+    "username": "__SQL_USER__",
+    "password": "__SQL_PASSWORD__",
+    "port": "1433",
+    "create_db": "true"
+  },
+  "orchestrator": { "enabled": "true" },
+  "platform": { "enabled": "true" },
+  "automation_hub": { "enabled": "false" },
+  "automation_ops": { "enabled": "false" },
+  "action_center": { "enabled": "false" },
+  "test_manager": { "enabled": "false" },
+  "insights": { "enabled": "false" },
+  "apps": { "enabled": "false" },
+  "aicenter": { "enabled": "false" },
+  "documentunderstanding": { "enabled": "false" },
+  "task_mining": { "enabled": "false" },
+  "processmining": { "enabled": "false" }
+}
